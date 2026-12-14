@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="一人一颗火种，共赴鄂尔多斯。转动微缩城市，体验点亮 150 颗火种的瞬间。"><title>点亮暖城 · EAD 黑客松鄂尔多斯站互动演示</title><link rel="stylesheet" href="./style.css">
+<body class="screen">
+<main>
+<svg class="backdrop" viewBox="0 0 1600 900" aria-hidden="true">
+<defs>
+ <g id="cloud"><path fill="#9ad6ff" d="M0 85v-35h26V30h41V10h61v21h25v19h38v14h26v21Z"/><path fill="#e7fbff" d="M0 75V47h26V26h41V6h61v21h25v19h38v14h26v15Z"/><path fill="white" d="M0 63V47h26V26h41V6h61v10H78v19H38v18H12v10Z"/></g>
+ <path id="star" d="M-4 -15H4V-6H9V-3H15V4H7V7H4V15H-4V7H-7V4H-15V-3H-8V-6H-4Z"/>
+ <path id="heart" fill="#ff5287" d="M0 6h6V0h12v6h6V0h12v6h6v18h-6v6h-6v6h-6v6h-6v-6h-6v-6H6v-6H0z"/>
+ <pattern id="checks" width="74" height="74" patternUnits="userSpaceOnUse"><path fill="white" d="M0 0h37v37H0zM37 37h37v37H37z"/></pattern>
+</defs>
+<g class="clouds" opacity=".74"><use href="#cloud" transform="translate(-105 126) scale(1.25)"/><use href="#cloud" transform="translate(321 58) scale(.65)"/><use href="#cloud" transform="translate(1071 32) scale(.74)"/><use href="#cloud" transform="translate(1450 150) scale(1.3)"/><use href="#cloud" transform="translate(422 541) scale(.75)"/><use href="#cloud" transform="translate(-154 480) scale(1.2)"/></g>
+<g class="twinkles" fill="white"><use href="#star" x="502" y="78"/><use href="#star" x="950" y="84"/><use href="#star" x="1289" y="138"/><use href="#star" x="1492" y="688"/><use href="#star" x="38" y="399"/></g>
+<g class="twinkles" fill="#ffbe0a"><use href="#star" x="419" y="168"/><use href="#star" transform="translate(1517 323) scale(1.5)"/><use href="#star" x="516" y="718"/></g>
+<path d="M0 773H95V751H196V781H290V756H411V780H573V745H721V785H1242V737H1385V710H1517V678H1600V900H0Z" fill="white" opacity=".32"/>
+<path fill="url(#checks)" opacity=".32" d="M0 780H180V810H424V780H674V810H1328V763H1424V732H1600V900H0Z"/>
+</svg>
+<header><div class="logobar"><img src="./logo.png" alt="OTIC 暖城特色 OPC 社区、EAD 黑客松、OpenDev"></div><aside><small id="mode">互动演示</small><time></time><button id="expand" title="全屏" aria-label="全屏"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg></button></aside></header>
+<div id="stage"><canvas id="world"></canvas><canvas id="sky"></canvas><div id="tip"></div></div>
+<div id="welcome" aria-live="polite"></div>
+<section class="left">
+<div class="ticket">鄂尔多斯站　12.15 – 12.19 <i></i></div>
+<h1 aria-label="点亮暖城" data-copy="点亮暖城">点亮<span>暖城</span></h1>
+<p>一人一颗火种，共赴鄂尔多斯</p>
+<div class="stats">
+<div class="numbers"><b id="count">000</b><span> / 150</span></div>
+<div class="track"><div></div></div>
+<div class="desc"><span class="label">已点亮火种 </span><em>·</em> <span id="progress">等待第一位选手</span></div>
+</div></section>
+<div class="actions">
+<button type="button" id="one"><i class="fire" aria-hidden="true"></i><span>点亮一颗</span></button>
+<button type="button" id="all"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#star"/></svg><span>点亮全城</span></button>
+</div>
+<section class="partners" aria-label="生态合作伙伴">
+<b>生态合作伙伴</b>
+<div class="marquee"><div class="belt"><div class="logos">
+ <img src="./p1.png" width="9437" height="414" alt="生态合作伙伴第一组">
+ <img src="./p2.png" width="9482" height="652" alt="生态合作伙伴第二组">
+ <img src="./p3.png" width="10235" height="561" alt="生态合作伙伴第三组">
+</div></div></div>
+</section>
+<div id="final" hidden><div>150 / 150</div><h2>暖城已点亮</h2><p>150 颗火种，共同点亮鄂尔多斯</p></div>
+</main><script src="./three.js"></script><script src="./city.js"></script><script src="./board.js"></script></body></html>
